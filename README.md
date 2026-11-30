@@ -39,4 +39,4 @@ npm run build    # site/ со страницей и version.json
 
 ---
 
-Лицензия MIT · Сделано с помощью Claude
+Лицензия MIT
